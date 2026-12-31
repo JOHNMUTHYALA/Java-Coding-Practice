@@ -1,0 +1,43 @@
+public class EvenOrOdd {
+    public static boolean EvenOdd(int n){
+        int rem=n%2;
+        if(rem==0){
+            return true;
+        }
+        else{
+            return false;
+        }
+    }
+    public static void main(String[] args){
+        int n=6;
+        if(EvenOdd(n)==true){
+            System.out.println("true");
+        }
+        else{
+            System.out.println("false");
+        }
+
+    }
+}
+/*
+class EvenOddByBitwise {
+    public static boolean isEven(int n){
+        if((n&1)==0){
+            return true;
+        }
+        else{
+            return false;
+        }
+    }
+    public static void main(String[] args){
+        int n=7;
+        if(isEven(n)==true){
+            System.out.println("true");
+        }
+        else{
+            System.out.println("false");
+        }
+
+    }
+}
+ */
